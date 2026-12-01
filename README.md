@@ -159,4 +159,4 @@ Note: The current firmware receives barcode values through an HTTP request. A ph
 This project secured Second Prize at Tech Expo 2025, organized by the Department of Electronics and Communication Engineering, Annamacharya University, Rajampet.
 
 
-## LinkedIn: https://www.linkedin.com/in/murali-krishna-goli-724531348/
+### LinkedIn: https://www.linkedin.com/in/murali-krishna-goli-724531348/
